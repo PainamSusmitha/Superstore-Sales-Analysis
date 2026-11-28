@@ -1,30 +1,34 @@
 # Superstore Sales Analysis (Excel Project)
 
 ## 📊 Project Overview
-This project analyzes sales data using Excel to understand business performance and generate insights.
+An Excel dashboard that compares Superstore sales across regions, categories, customer segments and ship modes.
+
+## 🗂 Dataset
+- Source: Kaggle Superstore Dataset
+- Size: 9,800 rows × 21 columns
+- Currency: USD ($)
 
 ## 🛠 Tools Used
 - Microsoft Excel
 - Pivot Tables
-- Charts
+- Pivot Charts
 - Slicers
 
-## 📈 Key Features
-- Sales analysis by region, category, and time
-- Interactive dashboard using slicers
-- Identification of top products and customers
-- Monthly sales trend analysis
+## 📈 Analysis Performed
+- Region-wise sales
+- Category-wise sales
+- Customer segment comparison
+- Sales by ship mode
 
 ## 🔍 Key Insights
-- West region contributes the highest sales
-- Technology category generates maximum revenue
-- Sales peak during months 10–11
+- Total sales: $2.26M
+- West is the top region with $710.2K
+- Technology leads all categories with $827.5K
 - Standard Class is the most used shipping mode
 
 ## 📁 Files Included
-- Excel Dashboard (.xlsx)
-- Project Report (PDF)
-- Presentation (.pptx)
+- `Super Store Sales Analysis.xlsx` : Excel workbook
+- `Superstore Sales Analysis.png` : Dashboard screenshot
 
-## Dashboard Preview
+## 🖼 Dashboard Preview
 ![Dashboard Preview](Superstore%20Sales%20Analysis.png)
